@@ -29,7 +29,7 @@ provider "idsec" {
 # Onboard a single GCP project to CCE with SIA enabled.
 module "gcp_project_cce" {
   source     = "cyberark/cce-project/gcp"
-  version    = "0.1.0"
+  version    = "0.1.1"
   project_id = var.project_id
   sia = {
     enable = true
